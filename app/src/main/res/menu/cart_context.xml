@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/ctxIncrease"
+        android:title="Increase quantity (+1)" />
+
+    <item
+        android:id="@+id/ctxDecrease"
+        android:title="Decrease quantity (-1)" />
+
+    <item
+        android:id="@+id/ctxDelete"
+        android:title="Delete from cart" />
+
+</menu>

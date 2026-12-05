@@ -1,0 +1,14 @@
+[
+  { "name": "Chicken Bucket",     "emoji": "🍗", "price": 850,  "category": "Buckets", "description": "8 pieces of crispy fried chicken." },
+  { "name": "Family Bucket",      "emoji": "🍗", "price": 1650, "category": "Buckets", "description": "16 pieces of chicken, 2 large fries and a 1.5L drink." },
+  { "name": "Hot Wings Bucket",   "emoji": "🔥", "price": 990,  "category": "Buckets", "description": "20 spicy hot wings with dip." },
+  { "name": "Chicken Burger",     "emoji": "🍔", "price": 450,  "category": "Burgers", "description": "Crispy chicken fillet, lettuce and mayo." },
+  { "name": "Zinger Burger",      "emoji": "🍔", "price": 550,  "category": "Burgers", "description": "Spicy zinger fillet with cheese and sauce." },
+  { "name": "Double Beef Burger", "emoji": "🍔", "price": 750,  "category": "Burgers", "description": "Two beef patties, cheese, onions and pickles." },
+  { "name": "French Fries",       "emoji": "🍟", "price": 200,  "category": "Snacks",  "description": "Golden salted fries, regular size." },
+  { "name": "Nuggets",            "emoji": "🍗", "price": 350,  "category": "Snacks",  "description": "9 chicken nuggets with ketchup." },
+  { "name": "Hot Dog",            "emoji": "🌭", "price": 300,  "category": "Snacks",  "description": "Grilled sausage in a soft bun with mustard." },
+  { "name": "Cold Drink",         "emoji": "🥤", "price": 120,  "category": "Drinks",  "description": "Chilled 345ml soft drink." },
+  { "name": "Iced Coffee",        "emoji": "🧋", "price": 280,  "category": "Drinks",  "description": "Cold coffee with milk and ice." },
+  { "name": "Mineral Water",      "emoji": "💧", "price": 80,   "category": "Drinks",  "description": "500ml bottled water." }
+]

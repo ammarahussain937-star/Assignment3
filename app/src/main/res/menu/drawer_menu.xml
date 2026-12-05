@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/drawerHome"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Home" />
+
+        <item
+            android:id="@+id/drawerMenu"
+            android:icon="@android:drawable/ic_menu_search"
+            android:title="Food Menu" />
+
+        <item
+            android:id="@+id/drawerOrders"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="My Cart / Orders" />
+
+        <item
+            android:id="@+id/drawerDeals"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="Deals and Offers" />
+
+        <item
+            android:id="@+id/drawerProfile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="My Profile" />
+
+        <item
+            android:id="@+id/drawerSettings"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Settings" />
+
+        <item
+            android:id="@+id/drawerLogout"
+            android:icon="@android:drawable/ic_lock_power_off"
+            android:title="Logout" />
+
+    </group>
+
+</menu>

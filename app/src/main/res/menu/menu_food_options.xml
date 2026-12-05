@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Shown as an icon on the toolbar -->
+    <item
+        android:id="@+id/actionCart"
+        android:icon="@drawable/ic_cart"
+        android:title="My Cart"
+        app:showAsAction="ifRoom" />
+
+    <!-- These go inside the three-dot overflow -->
+    <item
+        android:id="@+id/actionSortLow"
+        android:title="Sort: price low to high" />
+
+    <item
+        android:id="@+id/actionSortHigh"
+        android:title="Sort: price high to low" />
+
+    <item
+        android:id="@+id/actionSortDefault"
+        android:title="Default order" />
+
+</menu>
