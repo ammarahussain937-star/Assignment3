@@ -67,3 +67,7 @@ Home / Profile --(Logout)--> Login
 - Layouts: LinearLayout, GridLayout, ConstraintLayout, DrawerLayout, RecyclerView, ListView.
 - Material Components: MaterialToolbar, BottomNavigationView, NavigationView, TabLayout.
 - Explicit Intents (with extras) for navigation, implicit Intent (`ACTION_SEND`) for Share.
+
+## Install the APK
+A ready-to-install debug build is in [`apk/111Hotel-Assignment3.apk`](apk/111Hotel-Assignment3.apk).
+Download it on an Android phone, open it and allow "Install unknown apps" when asked.
